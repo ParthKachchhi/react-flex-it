@@ -553,11 +553,11 @@ const Flexit = () => {
             </div>
             <div>
               <ul className='d-flex text-white fs-20 ps-0 mb-4'>
-                <li className='portfolio-btn ms-05 mr-20 fw-normal position-relative z-1 transition-0-3 active'>All</li>
-                <li className='portfolio-btn ms-05 mr-20 fw-normal position-relative z-1 transition-0-3'>Mobile Apps</li>
-                <li className='portfolio-btn ms-05 mr-20 fw-normal position-relative z-1 transition-0-3'>Cloud</li>
-                <li className='portfolio-btn ms-05 mr-20 fw-normal position-relative z-1 transition-0-3'>Data Analaysis</li>
-                <li className='portfolio-btn ms-05 mr-20 fw-normal position-relative z-1 transition-0-3'>Hosting</li>
+                <li className='portfolio-btn ms-05 mr-20 fw-normal position-relative z-1 transition-0-3 cursor-pointer'>All</li>
+                <li className='portfolio-btn ms-05 mr-20 fw-normal position-relative z-1 transition-0-3 cursor-pointer'>Mobile Apps</li>
+                <li className='portfolio-btn ms-05 mr-20 fw-normal position-relative z-1 transition-0-3 cursor-pointer'>Cloud</li>
+                <li className='portfolio-btn ms-05 mr-20 fw-normal position-relative z-1 transition-0-3 cursor-pointer'>Data Analaysis</li>
+                <li className='portfolio-btn ms-05 mr-20 fw-normal position-relative z-1 transition-0-3 cursor-pointer'>Hosting</li>
               </ul>
             </div>
             <div>

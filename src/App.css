@@ -448,6 +448,9 @@ header .sub-menu .sub-menu-link::before {
     line-height: 1.7;
 }
 
+.cursor-pointer{
+    cursor: pointer;
+}
 /* main css */
 
 .main-img {
@@ -689,13 +692,13 @@ header .sub-menu .sub-menu-link::before {
     scale: 0;
 }
 
-.section-6 .portfolio-btn.active {
+/* .section-6 .portfolio-btn.active {
     color: rgb(9 175 244);
 }
 
 .section-6 .portfolio-btn.active::before {
     opacity: 1;
-}
+} */
 
 .section-7 .client-img {
     width: 191px;
@@ -839,6 +842,6 @@ header .sub-menu .sub-menu-link:hover:before {
     transform: translateY(-5px);
 }
 
-.section-6 .portfolio-btn:hover:before{
+.section-6 .portfolio-btn:hover::before{
     scale: 1;
 }
