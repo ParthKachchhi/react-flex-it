@@ -59,7 +59,7 @@ const Flexit = () => {
   // counter
 
   const sectionRef = useRef(null);
-  const countersInitialized = useRef(false);
+  // const countersInitialized = useRef(false);
 
   useEffect(() => {
     const section = document.querySelector('.section-5');
@@ -172,7 +172,7 @@ const Flexit = () => {
         <header className='header fixed-top jost'>
           <div className="container d-flex justify-content-between align-items-center py-4">
             <div className='logo'>
-              <Link><img src="https://amincods.com/html/flex-it/assets/images/logo/logo-light.png" alt="" /></Link>
+              <Link><img src="/assets/logo-light.png" alt="" /></Link>
             </div>
             <div>
               <ul className='d-flex p-0 m-0'>
@@ -289,7 +289,7 @@ const Flexit = () => {
               <div className="section-1-2 col-6 main-animation" ref={el => tiltRef.current[0] = el}>
                 <div className='position-relative'>
                   <div>
-                    <img className='img-fluid' src="	https://amincods.com/html/flex-it/assets/images/hero/illustration-3.png" alt="" />
+                    <img className='img-fluid' src="/assets/illustration-3.png" alt="" />
                     <div className="radar position-absolute w-90 inset-0 rounded-circle bg-blue-2 z-n1 top-0 left-0"></div>
                     <div className="orbit position-absolute w-100 inset-0 rounded-circle bg-transparent z-n1"></div>
                   </div>
@@ -379,7 +379,7 @@ const Flexit = () => {
             <div className="row">
               <div className="col-6">
                 <div>
-                  <div className="it-title fs-16 color-blue-1 fw-bolder letter-spacing-1 w-max-content position-relative px-3">SERVICES</div>
+                  <div className="it-title fs-16 color-blue-1 fw-bolder letter-spacing-1 w-max-content position-relative px-3">ABOUT US</div>
                   <div className='mb-40'>
                     <h2 className='position-relative fs-48 text-white letter-spacing-1-5'>Trusted By Worldwide Clients Since
                       <span className='color-blue-1 position-relative'> 1980.
@@ -431,7 +431,7 @@ const Flexit = () => {
                   <div className='d-flex justify-content-between align-items-center'>
                     <Link className='btn-outline d-inline-block fs-19 text-white border-blue-1 bg-blue-2 text-decoration-none d-flex justify-content-center align-items-center letter-spacing-1 fw-medium gap-2 btn-space-1 ani-btn-2 transition-0-3'>Get In Touch</Link>
                     <div>
-                      <img className='signature-img' src="https://amincods.com/html/flex-it/assets/images/about/signature-light.png" alt="" />
+                      <img className='signature-img' src="/assets/signature-light.png" alt="" />
                       <div className='text-center color-blue-1 mt-n5'>CEO & Founder </div>
                     </div>
                   </div>
@@ -439,7 +439,7 @@ const Flexit = () => {
               </div>
               <div className="col-6 main-animation d-flex align-items-center" ref={el => tiltRef.current[1] = el} >
                 <div className='position-relative '>
-                  <img className='img-fluid' src="https://amincods.com/html/flex-it/assets/images/about/1.png" alt="" />
+                  <img className='img-fluid' src="/assets/about.jpg" alt="" />
                 </div>
               </div>
             </div>
@@ -450,7 +450,7 @@ const Flexit = () => {
             <div className="row">
               <div className="col-6 main-animation d-flex align-items-center" ref={el => tiltRef.current[2] = el} >
                 <div className='position-relative '>
-                  <img className='img-fluid' src="https://amincods.com/html/flex-it/assets/images/about/2.png" alt="" />
+                  <img className='img-fluid' src="/assets/about-2.png" alt="" />
                 </div>
               </div>
               <div className="col-6">
@@ -564,32 +564,32 @@ const Flexit = () => {
               <div className="row">
                 <div className="col-4 p-08">
                   <div>
-                    <Link><img className='img-fluid' src="https://amincods.com/html/flex-it/assets/images/portfolio/1.jpg" alt="" /></Link>
+                    <Link><img className='img-fluid' src="/assets/portfolio-1.jpg" alt="" /></Link>
                   </div>
                 </div>
                 <div className="col-4 p-08">
                   <div>
-                    <Link><img className='img-fluid' src="https://amincods.com/html/flex-it/assets/images/portfolio/2.jpg" alt="" /></Link>
+                    <Link><img className='img-fluid' src="/assets/portfolio-2.jpg" alt="" /></Link>
                   </div>
                 </div>
                 <div className="col-4 p-08">
                   <div>
-                    <Link><img className='img-fluid' src="https://amincods.com/html/flex-it/assets/images/portfolio/3.jpg" alt="" /></Link>
+                    <Link><img className='img-fluid' src="/assets/portfolio-3.jpg" alt="" /></Link>
                   </div>
                 </div>
                 <div className="col-4 p-08">
                   <div>
-                    <Link><img className='img-fluid' src="https://amincods.com/html/flex-it/assets/images/portfolio/4.jpg" alt="" /></Link>
+                    <Link><img className='img-fluid' src="/assets/portfolio-4.jpg" alt="" /></Link>
                   </div>
                 </div>
                 <div className="col-4 p-08">
                   <div>
-                    <Link><img className='img-fluid' src="https://amincods.com/html/flex-it/assets/images/portfolio/5.jpg" alt="" /></Link>
+                    <Link><img className='img-fluid' src="/assets/portfolio-5.jpg" alt="" /></Link>
                   </div>
                 </div>
                 <div className="col-4 p-08">
                   <div>
-                    <Link><img className='img-fluid' src="https://amincods.com/html/flex-it/assets/images/portfolio/6.jpg" alt="" /></Link>
+                    <Link><img className='img-fluid' src="/assets/portfolio-6.jpg" alt="" /></Link>
                   </div>
                 </div>
               </div>
@@ -605,32 +605,37 @@ const Flexit = () => {
               <Slider {...settings1}>
                 <div>
                   <div className='client-img bg-white rounded-3' >
-                    <Link class='text-center d-flex justify-content-center'><img className='img-fluid logo' src="	https://amincods.com/html/flex-it/assets/images/clients-logos/1-white.png" alt="" /></Link>
+                    <Link class='text-center d-flex justify-content-center'><img className='img-fluid logo' src="/assets/clients-logos-1-white.png" alt="" /></Link>
                   </div>
                 </div>
                 <div>
                   <div className='client-img bg-white rounded-3' >
-                    <Link class='text-center d-flex justify-content-center'><img className='img-fluid logo' src="	https://amincods.com/html/flex-it/assets/images/clients-logos/2-white.png" alt="" /></Link>
+                    <Link class='text-center d-flex justify-content-center'><img className='img-fluid logo' src="/assets/clients-logos-2-white.png" alt="" /></Link>
                   </div>
                 </div>
                 <div>
                   <div className='client-img bg-white rounded-3' >
-                    <Link class='text-center d-flex justify-content-center'><img className='img-fluid logo' src="	https://amincods.com/html/flex-it/assets/images/clients-logos/3-white.png" alt="" /></Link>
+                    <Link class='text-center d-flex justify-content-center'><img className='img-fluid logo' src="/assets/clients-logos-3-white.png" alt="" /></Link>
                   </div>
                 </div>
                 <div>
                   <div className='client-img bg-white rounded-3' >
-                    <Link class='text-center d-flex justify-content-center'><img className='img-fluid logo' src="	https://amincods.com/html/flex-it/assets/images/clients-logos/4-white.png" alt="" /></Link>
+                    <Link class='text-center d-flex justify-content-center'><img className='img-fluid logo' src="/assets/clients-logos-4-white.png" alt="" /></Link>
                   </div>
                 </div>
                 <div>
                   <div className='client-img bg-white rounded-3' >
-                    <Link class='text-center d-flex justify-content-center'><img className='img-fluid logo' src="	https://amincods.com/html/flex-it/assets/images/clients-logos/5-white.png" alt="" /></Link>
+                    <Link class='text-center d-flex justify-content-center'><img className='img-fluid logo' src="/assets/clients-logos-5-white.png" alt="" /></Link>
                   </div>
                 </div>
                 <div>
                   <div className='client-img bg-white rounded-3' >
-                    <Link class='text-center d-flex justify-content-center'><img className='img-fluid logo' src="	https://amincods.com/html/flex-it/assets/images/clients-logos/6-white.png" alt="" /></Link>
+                    <Link class='text-center d-flex justify-content-center'><img className='img-fluid logo' src="/assets/clients-logos-6-white.png" alt="" /></Link>
+                  </div>
+                </div>
+                <div>
+                  <div className='client-img bg-white rounded-3' >
+                    <Link class='text-center d-flex justify-content-center'><img className='img-fluid logo' src="/assets/clients-logos-7-white.png" alt="" /></Link>
                   </div>
                 </div>
               </Slider>
@@ -756,7 +761,7 @@ const Flexit = () => {
                     <div>
                       <div className='slider-content text-center d-flex align-items-center justify-content-center flex-column px-32'>
                         <div className="coustmer-img border border-3 rounded-circle border-blue-1 mb-32">
-                          <img className='img-fluid' src="https://amincods.com/html/flex-it/assets/images/testimonials/1.png" alt="" />
+                          <img className='img-fluid' src="/assets/testimonials-1.png" alt="" />
                         </div>
                         <div className="slider-text fs-24 fst-italic text-white lh-1-7 w-65">
                           <p className='mb-32'> ipsum dolor sit amet consectetur adipisicing elit. Quod, id sequi aut qui est ab, corporis quis maiores reiciendis explicabo odio tenetur nulla sint vel.</p>
@@ -770,7 +775,7 @@ const Flexit = () => {
                     <div>
                       <div className='slider-content text-center d-flex align-items-center justify-content-center flex-column px-32'>
                         <div className="coustmer-img border border-3 rounded-circle border-blue-1 mb-32">
-                          <img className='img-fluid' src="https://amincods.com/html/flex-it/assets/images/testimonials/2.png" alt="" />
+                          <img className='img-fluid' src="/assets/testimonials-2.png" alt="" />
                         </div>
                         <div className="slider-text fs-24 fst-italic text-white lh-1-7 w-65">
                           <p className='mb-32'> ipsum dolor sit amet consectetur adipisicing elit. Quod, id sequi aut qui est ab, corporis quis maiores reiciendis explicabo odio tenetur nulla sint vel.</p>
@@ -784,7 +789,7 @@ const Flexit = () => {
                     <div>
                       <div className='slider-content text-center d-flex align-items-center justify-content-center flex-column px-32'>
                         <div className="coustmer-img border border-3 rounded-circle border-blue-1 mb-32">
-                          <img className='img-fluid' src="https://amincods.com/html/flex-it/assets/images/testimonials/3.png" alt="" />
+                          <img className='img-fluid' src="/assets/testimonials-3.png" alt="" />
                         </div>
                         <div className="slider-text fs-24 fst-italic text-white lh-1-7 w-65">
                           <p className='mb-32'> ipsum dolor sit amet consectetur adipisicing elit. Quod, id sequi aut qui est ab, corporis quis maiores reiciendis explicabo odio tenetur nulla sint vel.</p>
@@ -818,7 +823,7 @@ const Flexit = () => {
                   <div className="post-box bg-blue-3 overflow-hidden rounded-1">
                     <Link>
                       <div className='position-relative mb-2'>
-                        <img className='img-fluid' src="https://amincods.com/html/flex-it/assets/images/blog/post-images/1.jpg" alt="" />
+                        <img className='img-fluid' src="/assets/blog-1.jpg" alt="" />
                         <div className="post-date position-absolute text-decoration-none text-white py-1 px-20 bg-blue-5 rounded-pill top-12 left-12">
                           <span>05 oct 2022</span>
                         </div>
@@ -844,7 +849,7 @@ const Flexit = () => {
                   <div className="post-box bg-blue-3 overflow-hidden rounded-1">
                     <Link>
                       <div className='position-relative mb-2'>
-                        <img className='img-fluid' src="https://amincods.com/html/flex-it/assets/images/blog/post-images/2.jpg" alt="" />
+                        <img className='img-fluid' src="/assets/blog-2.jpg" alt="" />
                         <div className="post-date position-absolute text-decoration-none text-white py-1 px-20 bg-blue-5 rounded-pill top-12 left-12">
                           <span>15 sep 2022</span>
                         </div>
@@ -870,7 +875,7 @@ const Flexit = () => {
                   <div className="post-box bg-blue-3 overflow-hidden rounded-1">
                     <Link>
                       <div className='position-relative mb-2'>
-                        <img className='img-fluid' src="https://amincods.com/html/flex-it/assets/images/blog/post-images/3.jpg" alt="" />
+                        <img className='img-fluid' src="/assets/blog-3.jpg" alt="" />
                         <div className="post-date position-absolute text-decoration-none text-white py-1 px-20 bg-blue-5 rounded-pill top-12 left-12">
                           <span>27 aug 2022</span>
                         </div>
@@ -901,7 +906,7 @@ const Flexit = () => {
             <div className="container">
               <div className="row">
                 <div className="col-4">
-                  <img className='img-fluid mb-4' src="https://amincods.com/html/flex-it/assets/images/logo/logo-colored.png" alt="" />
+                  <img className='img-fluid mb-4' src="/assets/logo-colored.png" alt="" />
                   <div>
                     <p className='color-white-1 fs-16 fw-medium lh-1-7 pe-3'>Lorem ipsum dolor, sit amet consectetur adipisicing elit.
                       Voluptatibus facere modi possimus dignissimos,

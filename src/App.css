@@ -670,7 +670,7 @@ header .sub-menu .sub-menu-link::before {
 }
 
 .img-2 {
-    background-image: linear-gradient(rgba(6, 9, 34, 0.8), rgba(6, 9, 34, 0.8)), url(https://amincods.com/html/flex-it/assets/images/sections-bg-images/pattern-bg-3.jpg);
+    background-image: linear-gradient(rgba(6, 9, 34, 0.8), rgba(6, 9, 34, 0.8)), url("../public/assets/pattern-bg-1.jpg");
 }
 
 .section-5 .row .border-top-bold {
@@ -720,7 +720,7 @@ header .sub-menu .sub-menu-link::before {
 }
 
 .img-3 {
-    background-image: linear-gradient(rgba(6, 9, 34, 0.75), rgba(6, 9, 34, 0.75)), url(https://amincods.com/html/flex-it/assets/images/sections-bg-images/1.jpg);
+    background-image: linear-gradient(rgba(6, 9, 34, 0.75), rgba(6, 9, 34, 0.75)), url("../public/assets/testimonials-bg.jpg");
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
@@ -746,7 +746,7 @@ header .sub-menu .sub-menu-link::before {
 }
 
 .img-4 {
-    background-image: linear-gradient(rgba(6, 9, 34, 0.75), rgba(6, 9, 34, 0.75)), url(https://amincods.com/html/flex-it/assets/images/sections-bg-images/footer-bg-1.jpg);
+    background-image: linear-gradient(rgba(6, 9, 34, 0.75), rgba(6, 9, 34, 0.75)), url("../public/assets/footer-bg-1.jpg");
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
