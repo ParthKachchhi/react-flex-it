@@ -1,4 +1,3 @@
-import React from 'react'
 import { Link } from 'react-router-dom/cjs/react-router-dom.min'
 import { AiOutlineSearch, AiOutlineSun } from "react-icons/ai";
 import { BiLogoFacebook, BiLogoYoutube, BiLogoInstagram } from "react-icons/bi";
